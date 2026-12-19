@@ -7,13 +7,14 @@ import { usePageSeo } from '../lib/seo';
 
 interface BlogPostViewProps {
   slug: string;
+  onOpenQuote: () => void;
 }
 
 const PHONE_DISPLAY = '(561) 770-7957';
 const PHONE_HREF = 'tel:+15617707957';
 const SITE_HREF = 'https://www.insurancesimplified.info';
 
-function renderBlock(block: BlogBlock, index: number) {
+function renderBlock(block: BlogBlock, index: number, onOpenQuote: () => void) {
   if (block.type === 'heading') {
     const HeadingTag = block.level === 2 ? 'h2' : 'h3';
     const headingClass =
@@ -71,6 +72,13 @@ function renderBlock(block: BlogBlock, index: number) {
           >
             Call {PHONE_DISPLAY}
           </a>
+          <button
+            type="button"
+            onClick={onOpenQuote}
+            className="inline-flex items-center justify-center rounded-xl min-h-[48px] px-6 bg-white/10 text-white border border-white/30 font-headline font-bold text-sm hover:bg-white/20 transition-colors cursor-pointer"
+          >
+            Get a Quote
+          </button>
         </div>
       </section>
     );
@@ -129,7 +137,7 @@ function ArticleJsonLd({ post }: { post: BlogPost }) {
   );
 }
 
-export const BlogPostView: React.FC<BlogPostViewProps> = ({ slug }) => {
+export const BlogPostView: React.FC<BlogPostViewProps> = ({ slug, onOpenQuote }) => {
   const post = getBlogPost(slug);
 
   usePageSeo(
@@ -178,7 +186,7 @@ export const BlogPostView: React.FC<BlogPostViewProps> = ({ slug }) => {
       </header>
 
       <div className="glass-card rounded-3xl p-6 md:p-10 border border-outline-variant/30 space-y-6">
-        {post.content.map((block, index) => renderBlock(block, index))}
+        {post.content.map((block, index) => renderBlock(block, index, onOpenQuote))}
       </div>
     </article>
   );

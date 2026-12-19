@@ -1,5 +1,6 @@
 import React from 'react';
 import { Page } from '../types';
+import { openQuoteScheduler } from '../lib/scheduler';
 
 interface TermsViewProps {
   onNavigate: (page: Page) => void;
@@ -11,7 +12,7 @@ export const TermsView: React.FC<TermsViewProps> = ({ onNavigate, onOpenQuote })
     if (onOpenQuote) {
       onOpenQuote();
     } else {
-      window.open('https://scheduler.zoom.us/Insurance-Made-Simple', '_blank', 'noopener,noreferrer');
+      openQuoteScheduler();
     }
   };
 

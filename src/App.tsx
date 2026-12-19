@@ -20,6 +20,7 @@ import { BlogIndexView } from './views/BlogIndexView';
 import { BlogPostView } from './views/BlogPostView';
 import { blogSlugFromPath, navigateTo, pageFromPath, pathForPage, usePathname } from './lib/routing';
 import { DEFAULT_SEO, usePageSeo } from './lib/seo';
+import { openQuoteScheduler } from './lib/scheduler';
 
 const PAGE_SEO: Partial<Record<Page, { title: string; description: string }>> = {
   home: {
@@ -83,7 +84,7 @@ export default function App() {
   const [bookingDetails, setBookingDetails] = useState<BookingDetails | null>(null);
 
   const handleOpenQuote = () => {
-    window.open('https://scheduler.zoom.us/Insurance-Made-Simple', '_blank', 'noopener,noreferrer');
+    openQuoteScheduler();
   };
 
   useEffect(() => {
@@ -163,13 +164,17 @@ export default function App() {
           <ConfirmationView bookingDetails={bookingDetails} onNavigate={handleNavigate} />
         )}
         {currentPage === 'privacy' && <PrivacyView onNavigate={handleNavigate} />}
-        {currentPage === 'terms' && <TermsView onNavigate={handleNavigate} />}
-        {currentPage === 'blog' && !blogSlug && <BlogIndexView />}
-        {currentPage === 'blog' && blogSlug && <BlogPostView slug={blogSlug} />}
+        {currentPage === 'terms' && (
+          <TermsView onNavigate={handleNavigate} onOpenQuote={handleOpenQuote} />
+        )}
+        {currentPage === 'blog' && !blogSlug && <BlogIndexView onOpenQuote={handleOpenQuote} />}
+        {currentPage === 'blog' && blogSlug && (
+          <BlogPostView slug={blogSlug} onOpenQuote={handleOpenQuote} />
+        )}
       </main>
 
       {/* Footer */}
-      <Footer onNavigate={handleNavigate} />
+      <Footer onNavigate={handleNavigate} onOpenQuote={handleOpenQuote} />
     </div>
   );
 }

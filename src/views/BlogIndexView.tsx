@@ -3,7 +3,11 @@ import { AppLink } from '../components/AppLink';
 import { BLOG_INDEX_SEO, blogPosts, formatBlogDate } from '../data/blogPosts';
 import { usePageSeo } from '../lib/seo';
 
-export const BlogIndexView: React.FC = () => {
+interface BlogIndexViewProps {
+  onOpenQuote: () => void;
+}
+
+export const BlogIndexView: React.FC<BlogIndexViewProps> = ({ onOpenQuote }) => {
   usePageSeo(BLOG_INDEX_SEO);
 
   return (
@@ -19,6 +23,13 @@ export const BlogIndexView: React.FC = () => {
         <p className="font-body text-base md:text-lg text-slate-100 max-w-2xl mx-auto leading-relaxed">
           Plain-English articles for Palm Beach County families reviewing life insurance, Fixed Indexed Annuities, and income planning.
         </p>
+        <button
+          type="button"
+          onClick={onOpenQuote}
+          className="bg-white/10 text-white border border-white/30 px-8 py-3.5 rounded-xl font-headline font-bold text-sm min-h-[48px] hover:bg-white/20 transition-all cursor-pointer"
+        >
+          Get a Quote
+        </button>
       </section>
 
       <section className="max-w-4xl mx-auto w-full space-y-6">

@@ -6,9 +6,10 @@ import { pathForPage } from '../lib/routing';
 
 interface FooterProps {
   onNavigate: (page: Page) => void;
+  onOpenQuote: () => void;
 }
 
-export const Footer: React.FC<FooterProps> = () => {
+export const Footer: React.FC<FooterProps> = ({ onOpenQuote }) => {
   const footerLinks: { label: string; page: Page }[] = [
     { label: 'Blog', page: 'blog' },
     { label: 'Privacy Policy', page: 'privacy' },
@@ -55,6 +56,13 @@ export const Footer: React.FC<FooterProps> = () => {
               {item.label}
             </AppLink>
           ))}
+          <button
+            type="button"
+            onClick={onOpenQuote}
+            className="text-white/80 hover:text-white hover:underline transition-all cursor-pointer"
+          >
+            Get a Quote
+          </button>
         </nav>
 
         {/* Copyright */}
