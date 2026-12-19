@@ -1,8 +1,40 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
-import {copyFileSync} from 'fs';
+import {copyFileSync, mkdirSync, writeFileSync} from 'fs';
 import path from 'path';
-import {defineConfig} from 'vite';
+import {defineConfig, type Plugin} from 'vite';
+import {generateRobotsTxt, generateSitemapXml} from './src/lib/sitemap';
+
+function seoStaticFilesPlugin(): Plugin {
+  const emitSeoFiles = (outDir: string) => {
+    mkdirSync(outDir, {recursive: true});
+    writeFileSync(path.join(outDir, 'sitemap.xml'), generateSitemapXml());
+    writeFileSync(path.join(outDir, 'robots.txt'), generateRobotsTxt());
+  };
+
+  return {
+    name: 'seo-static-files',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const url = req.url?.split('?')[0];
+        if (url === '/sitemap.xml') {
+          res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+          res.end(generateSitemapXml());
+          return;
+        }
+        if (url === '/robots.txt') {
+          res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+          res.end(generateRobotsTxt());
+          return;
+        }
+        next();
+      });
+    },
+    closeBundle() {
+      emitSeoFiles(path.resolve(__dirname, 'dist'));
+    },
+  };
+}
 
 export default defineConfig(() => {
   return {
@@ -10,6 +42,7 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      seoStaticFilesPlugin(),
       {
         name: 'spa-fallback-404',
         closeBundle() {

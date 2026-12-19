@@ -1,24 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Page } from '../types';
+import { PAGE_PATHS, SITE_ORIGIN } from './sitePaths';
 
-export const SITE_ORIGIN = 'https://www.insurancesimplified.info';
-
-const PAGE_PATHS: Record<Page, string> = {
-  home: '/',
-  term: '/term',
-  'whole-life': '/whole-life',
-  iul: '/iul',
-  annuities: '/annuities',
-  calculator: '/calculator',
-  medicare: '/medicare',
-  resources: '/resources',
-  faq: '/faq',
-  consultation: '/consultation',
-  confirmation: '/confirmation',
-  privacy: '/privacy',
-  terms: '/terms',
-  blog: '/blog',
-};
+export { SITE_ORIGIN };
 
 const PATH_PAGES: Record<string, Page> = Object.fromEntries(
   Object.entries(PAGE_PATHS).map(([page, path]) => [path, page as Page]),
