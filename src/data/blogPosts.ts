@@ -13,6 +13,7 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   publishedAt: string;
+  updatedAt?: string;
   readTime: string;
   keywords: string[];
   content: BlogBlock[];
