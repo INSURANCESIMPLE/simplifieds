@@ -11,7 +11,8 @@ export type Page =
   | 'consultation'
   | 'confirmation'
   | 'privacy'
-  | 'terms';
+  | 'terms'
+  | 'blog';
 
 export interface BookingDetails {
   date: string;

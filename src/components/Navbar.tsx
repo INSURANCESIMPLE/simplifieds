@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Page } from '../types';
 import logoImg from '../assets/images/regenerated_image_1784836028536.png';
+import { AppLink } from './AppLink';
+import { pathForPage } from '../lib/routing';
 
 interface NavbarProps {
   currentPage: Page;
@@ -8,7 +10,7 @@ interface NavbarProps {
   onOpenQuote: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQuote }) => {
+export const Navbar: React.FC<NavbarProps> = ({ currentPage, onOpenQuote }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navItems: { label: string; page: Page }[] = [
@@ -20,10 +22,10 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQ
     { label: 'Medicare', page: 'medicare' },
     { label: 'Resources', page: 'resources' },
     { label: 'FAQ', page: 'faq' },
+    { label: 'Blog', page: 'blog' },
   ];
 
-  const handleItemClick = (item: (typeof navItems)[0]) => {
-    onNavigate(item.page);
+  const handleItemClick = () => {
     setMobileMenuOpen(false);
   };
 
@@ -31,8 +33,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQ
     <nav className="bg-surface-container-lowest/95 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm fixed top-0 w-full z-50 left-0 right-0">
       <div className="flex justify-between items-center min-h-[72px] gap-4 py-2 px-3 sm:px-6 xl:px-8 max-w-container-max mx-auto w-full">
         {/* Brand Logo & Title */}
-        <div
-          onClick={() => onNavigate('home')}
+        <AppLink
+          href="/"
           className="flex items-center gap-3 cursor-pointer group hover:-translate-y-0.5 transition-transform flex-shrink-0 mr-2 xl:mr-4"
         >
           <div className="h-12 md:h-14 flex items-center justify-center group-hover:scale-105 transition-transform flex-shrink-0">
@@ -42,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQ
               src={logoImg}
             />
           </div>
-        </div>
+        </AppLink>
 
         {/* Desktop Links - Evenly Spaced Across Header */}
         <div className="hidden lg:flex items-center gap-1 xl:gap-2 flex-1 mx-2 xl:mx-4 max-w-4xl">
@@ -55,13 +57,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQ
             }`;
 
             return (
-              <button
+              <AppLink
                 key={item.label}
-                onClick={() => handleItemClick(item)}
+                href={pathForPage(item.page)}
                 className={baseClass}
               >
                 {item.label}
-              </button>
+              </AppLink>
             );
           })}
         </div>
@@ -112,13 +114,14 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenQ
             }`;
 
             return (
-              <button
+              <AppLink
                 key={item.label}
-                onClick={() => handleItemClick(item)}
+                href={pathForPage(item.page)}
+                onClick={handleItemClick}
                 className={btnClass}
               >
                 {item.label}
-              </button>
+              </AppLink>
             );
           })}
           <div className="pt-2 border-t border-outline-variant/20 mt-1 flex flex-col gap-2">
