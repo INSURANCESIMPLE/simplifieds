@@ -2,6 +2,7 @@ export type BlogBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'heading'; level: 2 | 3; text: string }
   | { type: 'list'; items: string[] }
+  | { type: 'table'; headers: string[]; rows: string[][] }
   | { type: 'callout'; text: string }
   | { type: 'cta'; heading: string; text: string };
 
@@ -27,6 +28,138 @@ export const BLOG_INDEX_SEO = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'final-expense-vs-mortgage-protection-palm-beach-county',
+    title:
+      'Final Expense Insurance vs. Mortgage Protection: How Palm Beach County Families Choose the Right Coverage',
+    seoTitle: 'Final Expense vs. Mortgage Protection | Palm Beach County FL',
+    description:
+      'Compare final expense whole life and mortgage protection term insurance for Palm Beach County and multi-state families. Independent quotes from Jason York.',
+    excerpt:
+      'Palm Beach County families often need coverage for the home loan and for final expenses. This guide compares mortgage protection term insurance with final expense whole life.',
+    category: 'Life & Annuities',
+    publishedAt: '2026-12-21',
+    readTime: '4 min read',
+    keywords: [
+      'final expense insurance vs mortgage protection',
+      'mortgage protection life insurance',
+      'burial insurance Palm Beach County',
+      'independent life insurance broker',
+      'life insurance West Palm Beach',
+      'final expense Palm Beach Gardens',
+      'mortgage protection Boynton Beach',
+      'Delray Beach life insurance',
+    ],
+    content: [
+      {
+        type: 'paragraph',
+        text: 'When families across Palm Beach County—from West Palm Beach and Palm Beach Gardens to Boynton Beach and Delray Beach—sit down to review life insurance, two goals come up more than almost anything else: keeping the family home secure and making sure loved ones are never left scrambling to pay for final expenses.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Both goals are deeply practical, yet they call for very different types of life insurance. Understanding how **mortgage protection** and **final expense insurance** work helps families match each dollar of premium to the exact job it needs to do.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What Is Mortgage Protection Insurance?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Mortgage protection is designed to protect a household\'s largest temporary debt—the home loan—so a surviving spouse or family members can stay in the home without financial strain if the unexpected happens.',
+      },
+      {
+        type: 'paragraph',
+        text: 'While some lenders market traditional mortgage protection policies that pay the bank directly and decrease in value as the loan balance shrinks, many families prefer an **individually owned term life insurance policy** structured around the mortgage. Key features typically include:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Matched term length:** Policies are commonly set for 15, 20, or 30 years to line up with the remaining mortgage timeline.',
+          '**Level death benefit and fixed premiums:** Unlike decreasing lender policies, a level term policy keeps the full payout amount steady while the mortgage balance goes down.',
+          '**Family control over the payout:** The benefit goes directly to the chosen beneficiaries—not the mortgage lender—so the family decides whether to pay off the house, keep making monthly payments, or cover property taxes, HOA dues, and everyday bills.',
+          '**Optional living benefits:** Depending on the carrier and underwriting, many modern policies include riders that allow access to a portion of the benefit in the event of a qualifying chronic, critical, or terminal illness.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What Is Final Expense Insurance?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Final expense insurance—often called burial insurance—is a **permanent whole life policy** built for a lifelong need rather than a temporary loan. Instead of covering a six-figure mortgage, final expense coverage focuses on smaller, predictable end-of-life costs.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Common features include:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Focused coverage amounts:** Typical policies range from $5,000 to $35,000, designed to handle funeral and cremation services, cemetery costs, final utility or medical bills, and small outstanding balances.',
+          '**Permanent protection:** Coverage does not expire after a set number of years as long as premiums are paid.',
+          '**Locked-in rates:** Monthly premiums stay fixed for life and will not increase over time.',
+          '**Streamlined underwriting:** Many final expense carriers offer simplified-issue applications with no medical exam required, making approval faster and more accessible than traditional fully underwritten policies.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Comparing the Two Side by Side',
+      },
+      {
+        type: 'table',
+        headers: ['Feature', 'Mortgage Protection (Level Term)', 'Final Expense (Whole Life)'],
+        rows: [
+          [
+            '**Primary Goal**',
+            'Protect the home and replace household income during working years',
+            'Cover funeral costs, final bills, and leave a clean financial slate',
+          ],
+          ['**Duration**', 'Fixed term (typically 15–30 years)', 'Permanent (lifelong coverage)'],
+          ['**Typical Coverage**', '$100,000 to $1,000,000+', '$5,000 to $35,000'],
+          [
+            '**Cash Value**',
+            'Generally none (unless a return-of-premium rider is added)',
+            'Builds modest tax-deferred cash value over time',
+          ],
+          ['**Who Receives the Payout**', 'Named beneficiaries', 'Named beneficiaries'],
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Can a Household Use Both?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Yes—and many Palm Beach County and multi-state families do exactly that. Think of life insurance like a layered safety net: a term policy handles the big, temporary obligations (such as a 20-year mortgage or raising children), while a smaller permanent final expense policy stays in place for life long after the house is paid off and the term policy ends.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Reviewing both options together often prevents two common mistakes: overpaying for permanent insurance when a level term policy would cover a mortgage more affordably, or letting a term policy expire later in life with nothing left in place for final expenses.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Independent Guidance Across Palm Beach County and 21 States',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every insurer prices term life, mortgage protection, and final expense policies differently. Working with an independent broker makes it possible to compare top-rated carriers side by side rather than settling for a single company\'s rates.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Based in the West Palm Beach area, Jason York with Insurance Made Simple is licensed in **21 states**—including Florida, Georgia, North Carolina, South Carolina, Texas, New York, Pennsylvania, Ohio, Michigan, Virginia, and more—helping local Palm Beach County residents and extended family members nationwide find clear, straightforward protection.',
+      },
+      {
+        type: 'cta',
+        heading: 'Ready to compare mortgage protection and final expense options?',
+        text: 'To compare mortgage protection or final expense options with zero pressure, visit www.insurancesimplified.info or call (561) 770-7957 to schedule a free review.',
+      },
+    ],
+  },
   {
     slug: 'fixed-indexed-annuities-life-insurance-2027-palm-beach-county',
     title:
