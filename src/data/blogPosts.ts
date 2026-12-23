@@ -1,7 +1,7 @@
 export type BlogBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'heading'; level: 2 | 3; text: string }
-  | { type: 'list'; items: string[] }
+  | { type: 'list'; items: string[]; ordered?: boolean }
   | { type: 'table'; headers: string[]; rows: string[][] }
   | { type: 'callout'; text: string }
   | { type: 'cta'; heading: string; text: string };
@@ -28,6 +28,202 @@ export const BLOG_INDEX_SEO = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'employer-group-life-vs-personal-term-life-palm-beach-county',
+    title:
+      'Employer Group Life Insurance vs. Personal Term Life: Why Palm Beach County Families Review Coverage Before 2027',
+    seoTitle: 'Group Life vs. Personal Term Life | Palm Beach County',
+    description:
+      'Compare employer group life insurance and personal term life for Palm Beach County families heading into 2027. Free independent review with Jason York.',
+    excerpt:
+      'Employer group life insurance is a helpful workplace benefit, but it is usually tied to the job. Here is how Palm Beach County families compare it with personally owned term life heading into 2027.',
+    category: 'Life & Annuities',
+    publishedAt: '2026-12-23',
+    readTime: '6 min read',
+    keywords: [
+      'employer group life insurance vs personal term life',
+      'group life insurance Palm Beach County',
+      'term life insurance West Palm Beach',
+      'life insurance Boynton Beach',
+      'life insurance Delray Beach',
+      'group life Palm Beach Gardens',
+      'independent life insurance broker',
+      '2027 benefits review',
+    ],
+    content: [
+      {
+        type: 'paragraph',
+        text: 'The start of a new year is when many working households take stock of benefits, update beneficiary forms, and think about the year ahead. For families across West Palm Beach, Boynton Beach, Delray Beach, Palm Beach Gardens, and the rest of Palm Beach County, one of the most common places that review begins is the life insurance offered through an employer.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Group life insurance is a valuable workplace benefit, and for many employees it is the first life insurance ever owned. The question worth asking heading into 2027 is whether that workplace coverage, by itself, is enough to protect a household, or whether a personally owned term life policy should sit alongside it.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Employer Group Life Insurance Works',
+      },
+      {
+        type: 'paragraph',
+        text: 'Group life insurance is coverage an employer offers to eligible employees, often as part of a benefits package. Common features include:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Basic coverage tied to pay:** Many basic group policies provide a benefit equal to one or two times annual salary, though amounts vary by employer.',
+          '**Little or no underwriting for basic coverage:** Basic group coverage is often available without a medical exam, which makes it easy to obtain.',
+          '**Optional supplemental coverage:** Some employers let employees buy additional group coverage, sometimes with health questions or evidence of insurability for larger amounts.',
+          '**Payroll convenience:** Premiums, when the employee pays part of the cost, are usually deducted from paychecks.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'These features make group life simple and accessible. The limitations tend to show up later, when family needs grow or a career changes.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Where Workplace Coverage Can Fall Short',
+      },
+      {
+        type: 'paragraph',
+        text: '**Coverage amounts may not match family obligations.** A benefit of one or two times salary may not be enough to pay off a mortgage, replace income for several years, cover childcare or education costs, and handle everyday household bills. Families often calculate the gap by listing debts, future expenses, and years of income a surviving spouse or children would need.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Coverage is usually tied to the job.** In most cases, group life insurance ends, or becomes available only at a higher individual rate, when employment ends because of a job change, layoff, downsizing, or retirement. Some plans offer portability or conversion options, but those options can be limited or more expensive, and deadlines to elect them are often short.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Employer plans can change.** Employers may adjust benefits, carriers, or coverage amounts from one plan year to the next. A personally owned policy is not subject to those employer decisions.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Beneficiary and policy details can be overlooked.** Group coverage records are sometimes years old. A yearly benefits review is a good time to confirm that beneficiary designations reflect current wishes.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Personal Term Life Insurance Works',
+      },
+      {
+        type: 'paragraph',
+        text: 'Term life insurance is an individually owned policy that provides coverage for a set period, commonly 10, 15, 20, or 30 years. Key features typically include:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Coverage sized to the household:** Families can choose a benefit amount based on mortgage balance, income replacement, and future goals rather than a multiple of salary.',
+          '**Level premiums during the term:** Premiums are generally fixed for the length of the term, which makes budgeting predictable.',
+          '**Portability:** Because the policy belongs to the individual, not the employer, coverage stays in place through job changes, as long as premiums are paid.',
+          '**Family control:** The death benefit is paid to the named beneficiaries, who decide how to use it.',
+          '**Optional riders:** Depending on the carrier and underwriting, some policies include riders that allow access to a portion of the benefit after a qualifying chronic, critical, or terminal illness.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Term life does require an application, and pricing depends on factors such as age, health, coverage amount, and term length. Locking in a policy earlier in a career, while healthy, is often more affordable than waiting until later.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Comparing the Two Side by Side',
+      },
+      {
+        type: 'table',
+        headers: ['Feature', 'Employer Group Life', 'Personal Term Life'],
+        rows: [
+          ['Who owns the policy', 'Employer (group plan)', 'The individual'],
+          [
+            'Typical coverage amount',
+            'Often 1x–2x annual salary for basic coverage',
+            'Chosen by the policyholder based on family needs',
+          ],
+          [
+            'Stays with the family after a job change?',
+            'Usually ends or requires portability/conversion',
+            'Yes, as long as premiums are paid',
+          ],
+          [
+            'Premium structure',
+            'Often employer-paid for basic coverage; may rise with age for supplemental amounts',
+            'Generally level for the term',
+          ],
+          [
+            'Underwriting',
+            'Basic coverage often has little or none',
+            'Application and underwriting typically required',
+          ],
+          ['Best role', 'A helpful foundation', 'Filling the gap and providing long-term continuity'],
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Can a Household Keep Both?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Yes, and many families do. A practical approach is to treat employer group life as a foundation and use a personally owned term policy to cover the remaining gap. That way, if workplace coverage ends with a job change or retirement, the family still has protection in place.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A layered plan might look like this:',
+      },
+      {
+        type: 'list',
+        ordered: true,
+        items: [
+          'Employer group life as the base layer of coverage.',
+          'Personal term life sized to cover the mortgage and income replacement during working and child-raising years.',
+          'A smaller permanent policy, such as final expense coverage, for lifelong needs that remain after a term policy ends.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Reviewing these layers together helps families avoid two common problems: relying only on workplace coverage that may not follow them through a career change, or waiting to buy personal coverage until after a health change makes it harder to qualify.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Questions to Ask During a Year-End or New-Year Benefits Review',
+      },
+      {
+        type: 'list',
+        items: [
+          'How much group life coverage is currently in place, and is it a flat amount or a multiple of salary?',
+          'What happens to that coverage if employment ends or changes?',
+          'Does the plan offer portability or conversion, and what are the deadlines and costs?',
+          'What would it take to pay off the mortgage, replace income, and cover future family goals?',
+          'Are beneficiary designations on all policies current?',
+          'Would a personal term policy, locked in now, fill the gap affordably?',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Independent Guidance Across Palm Beach County and 21 States',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every insurer prices and underwrites term life differently, and group plan rules vary from employer to employer. Working with an independent broker makes it possible to compare options from multiple carriers side by side rather than settling for a single company\'s rates.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Based in the West Palm Beach area, Jason York with Insurance Made Simple is licensed in 21 states, helping local Palm Beach County residents and extended family members nationwide review life insurance with clear, straightforward explanations.',
+      },
+      {
+        type: 'cta',
+        heading: 'Ready to compare employer group life and personal term life?',
+        text: 'To compare employer group life and personal term life options with zero pressure, visit www.insurancesimplified.info, book a time at https://scheduler.zoom.us/medicare-professor, or call (561) 770-7957 to schedule a free review.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Educational disclaimer:** This article is for general educational purposes only and is not tax, legal, or financial advice. Coverage, features, and eligibility vary by carrier, policy, and employer plan.',
+      },
+    ],
+  },
   {
     slug: 'final-expense-vs-mortgage-protection-palm-beach-county',
     title:
