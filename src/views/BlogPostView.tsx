@@ -29,14 +29,18 @@ function renderBlock(block: BlogBlock, index: number, onOpenQuote: () => void) {
   }
 
   if (block.type === 'list') {
+    const ListTag = block.ordered ? 'ol' : 'ul';
+    const listClass = block.ordered
+      ? 'list-decimal pl-6 space-y-3 font-body text-base md:text-lg text-on-surface-variant leading-relaxed'
+      : 'list-disc pl-6 space-y-3 font-body text-base md:text-lg text-on-surface-variant leading-relaxed';
     return (
-      <ul key={index} className="list-disc pl-6 space-y-3 font-body text-base md:text-lg text-on-surface-variant leading-relaxed">
+      <ListTag key={index} className={listClass}>
         {block.items.map((item) => (
           <li key={item}>
             <RichText text={item} />
           </li>
         ))}
-      </ul>
+      </ListTag>
     );
   }
 
