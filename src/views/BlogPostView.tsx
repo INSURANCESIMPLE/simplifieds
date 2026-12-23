@@ -40,6 +40,42 @@ function renderBlock(block: BlogBlock, index: number, onOpenQuote: () => void) {
     );
   }
 
+  if (block.type === 'table') {
+    return (
+      <div key={index} className="overflow-x-auto rounded-xl border border-outline-variant/40 shadow-sm">
+        <table className="w-full text-left font-body text-sm md:text-base min-w-[600px]">
+          <thead className="bg-[#002F56] text-white">
+            <tr>
+              {block.headers.map((header) => (
+                <th key={header} className="p-3.5 md:p-4 font-headline font-bold">
+                  {header}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-outline-variant/20 bg-white">
+            {block.rows.map((row) => (
+              <tr key={row.join('|')}>
+                {row.map((cell, cellIndex) => (
+                  <td
+                    key={`${row[0]}-${cellIndex}`}
+                    className={
+                      cellIndex === 0
+                        ? 'p-3.5 md:p-4 font-semibold text-trust-navy'
+                        : 'p-3.5 md:p-4 text-slate-700'
+                    }
+                  >
+                    <RichText text={cell} />
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+
   if (block.type === 'callout') {
     return (
       <aside
