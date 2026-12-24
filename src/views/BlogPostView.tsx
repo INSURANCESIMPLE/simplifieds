@@ -47,7 +47,11 @@ function renderBlock(block: BlogBlock, index: number, onOpenQuote: () => void) {
   if (block.type === 'table') {
     return (
       <div key={index} className="overflow-x-auto rounded-xl border border-outline-variant/40 shadow-sm">
-        <table className="w-full text-left font-body text-sm md:text-base min-w-[600px]">
+        <table
+          className={`w-full text-left font-body text-sm md:text-base ${
+            block.headers.length >= 4 ? 'min-w-[880px]' : 'min-w-[600px]'
+          }`}
+        >
           <thead className="bg-[#002F56] text-white">
             <tr>
               {block.headers.map((header) => (
@@ -198,8 +202,12 @@ export const BlogPostView: React.FC<BlogPostViewProps> = ({ slug, onOpenQuote })
     return <BlogNotFound />;
   }
 
+  const hasWideTable = post.content.some(
+    (block) => block.type === 'table' && block.headers.length >= 4,
+  );
+
   return (
-    <article className="max-w-3xl mx-auto pb-20">
+    <article className={`${hasWideTable ? 'max-w-5xl' : 'max-w-3xl'} mx-auto pb-20`}>
       <ArticleJsonLd post={post} />
       <AppLink
         href="/blog"

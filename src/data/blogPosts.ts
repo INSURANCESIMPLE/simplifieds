@@ -29,6 +29,261 @@ export const BLOG_INDEX_SEO = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'fixed-indexed-annuities-record-q3-2026-annuity-sales-palm-beach-county',
+    title:
+      'Fixed Indexed Annuities After Record Q3 2026 Annuity Sales: Principal Protection and Predictable Retirement Income for Palm Beach County Retirees',
+    seoTitle: 'Fixed Indexed Annuities & Record 2026 Sales | Palm Beach',
+    description:
+      'Record Q3 2026 annuity sales show demand for protection. Learn how Fixed Indexed Annuities work, key trade-offs, and how they compare. Palm Beach County.',
+    excerpt:
+      'U.S. annuity sales set back-to-back quarterly records in 2026. Here is how Fixed Indexed Annuities work, how they compare with fixed annuities and CDs or market investments, and the trade-offs Palm Beach County retirees review before choosing a contract.',
+    category: 'Life & Annuities',
+    publishedAt: '2026-12-24',
+    readTime: '7 min read',
+    keywords: [
+      'fixed indexed annuity',
+      'fixed indexed annuities Palm Beach County',
+      'FIA vs fixed annuity MYGA',
+      'annuity vs CD',
+      'principal protection retirement',
+      'guaranteed lifetime income rider',
+      'record annuity sales 2026',
+      'annuities West Palm Beach',
+      'annuities Boynton Beach',
+      'annuities Delray Beach',
+      'annuities Palm Beach Gardens',
+      'independent annuity broker Palm Beach County',
+    ],
+    content: [
+      {
+        type: 'paragraph',
+        text: 'As 2026 comes to a close, one retirement theme keeps showing up in industry headlines: many households want a portion of their savings protected from market downturns, with the option of income they can count on later.',
+      },
+      {
+        type: 'paragraph',
+        text: 'The numbers back that up. According to LIMRA\'s Third Quarter 2026 U.S. Individual Annuity Sales Industry Report, released December 21, 2026, total U.S. individual annuity sales rose 6% from a year earlier to a record $128.4 billion in the third quarter. It was the second consecutive quarterly record, and the first quarter ever to top $125 billion. Through the first nine months of 2026, annuity sales reached $357.6 billion, up 3% from the same period in 2025. LIMRA also said early indicators point to the possibility of another record in the fourth quarter.',
+      },
+      {
+        type: 'paragraph',
+        text: 'For retirees and pre-retirees across West Palm Beach, Boynton Beach, Delray Beach, Palm Beach Gardens, and the rest of Palm Beach County, the year-end season is a natural time to ask what is behind that demand, and whether a Fixed Indexed Annuity (FIA) belongs in a retirement income plan. This guide explains, in plain English, what an FIA is, how it works, how it compares with other options, and the trade-offs worth reviewing before choosing a contract.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What Record Annuity Sales Say About Retirement Priorities',
+      },
+      {
+        type: 'paragraph',
+        text: 'LIMRA\'s breakdown shows where much of the momentum came from:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Fixed-rate deferred annuities** reached $46.1 billion in the third quarter, up 6% from a year earlier. That was the second-highest quarter on record for the product, behind only the fourth quarter of 2023. LIMRA noted that crediting rates kept climbing through the quarter as the Federal Reserve raised rates.',
+          '**Registered index-linked annuities (RILAs)** set another quarterly record at $25.3 billion, up 22% from a year earlier.',
+          '**Fixed indexed annuities** totaled $31.2 billion, slightly above the revised second-quarter figure but 6% lower than the third quarter of 2025. LIMRA said FIAs continue to face competitive pressure from fixed-rate deferred and RILA products.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'In other words, the record was driven by the overall annuity market, not by FIAs alone. Even so, the broader picture is clear: products designed around principal protection and predictable income remain a major part of how Americans prepare for retirement. LIMRA also pointed to a wave of maturing short-duration contracts from late 2023 that will need a new home by the end of 2026, which makes year-end and early-2027 a common moment for households to re-evaluate.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'What a Fixed Indexed Annuity Actually Is',
+      },
+      {
+        type: 'paragraph',
+        text: 'A Fixed Indexed Annuity is an insurance contract between the owner and an insurance company. It is not a direct investment in the stock market. The owner does not buy shares of an index, and the contract does not receive dividends from the index.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Instead, the insurance company uses a market index, such as the S&P 500, as a reference point to calculate how much interest, if any, is credited to the contract for a given period. The index is a measuring tool, not something the owner owns.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Because an FIA is an insurance product, every guarantee in the contract, including principal protection and any income guarantees, is backed by the claims-paying ability of the issuing insurance company. Terms, features, and availability vary by contract, carrier, and state.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'How Fixed Indexed Annuities Work',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Principal protection from market downturns',
+      },
+      {
+        type: 'paragraph',
+        text: 'When the linked index declines during a crediting period, the interest credited for that period is typically floored, often at zero. A market drop, by itself, does not reduce the contract\'s protected value from index losses. Withdrawals, surrender charges, or rider fees can still reduce the contract value, which is one reason liquidity planning matters.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Index-linked interest crediting',
+      },
+      {
+        type: 'paragraph',
+        text: 'When the linked index rises, the contract can earn interest based on that growth, subject to limits set in the contract. The most common limits are:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Cap rate:** The maximum interest that can be credited for the period. If the index gains more than the cap, the credit is limited to the cap.',
+          '**Participation rate:** The percentage of the index gain that is credited. A participation rate below 100% means only part of the gain is credited.',
+          '**Spread (or margin):** A set percentage subtracted from the index gain before interest is credited.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Carriers can generally adjust these limits at renewal within the terms of the contract, so it is worth understanding which terms are guaranteed and which can change.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Tax-deferred growth',
+      },
+      {
+        type: 'paragraph',
+        text: 'Interest earned inside an annuity grows tax-deferred, so taxes are generally not owed on the growth until money is withdrawn. Withdrawals of earnings are taxed as ordinary income, and withdrawals before age 59½ may be subject to an additional IRS tax. Tax treatment can vary by situation, so a tax professional is the right resource for individual questions.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Optional guaranteed lifetime income',
+      },
+      {
+        type: 'paragraph',
+        text: 'Many FIAs offer optional income riders or annuitization choices that can turn accumulated value into a stream of payments designed to last for life, sometimes covering a spouse as well. Riders often carry an annual fee, and the "income base" used to calculate rider payments is usually not the same as the cash surrender value. Reading how a rider works before choosing it helps avoid surprises.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Comparing the Options Side by Side',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every option has a role. The right fit depends on goals, time horizon, and how much access to the money may be needed along the way.',
+      },
+      {
+        type: 'table',
+        headers: [
+          'Feature',
+          'Fixed Indexed Annuity (FIA)',
+          'Fixed Annuity / MYGA',
+          'CDs & Market Investments',
+        ],
+        rows: [
+          [
+            'Principal protection',
+            'Protected from index losses, backed by the issuing insurer',
+            'Interest rate declared by the insurer; principal protected, backed by the issuing insurer',
+            'CDs are generally FDIC-insured within limits; market investments can lose value',
+          ],
+          [
+            'Growth potential',
+            'Interest linked to an index, limited by caps, participation rates, or spreads; can be zero in a down period',
+            'Fixed rate guaranteed for a set period',
+            'CDs pay a set rate; market investments have unlimited upside and downside potential',
+          ],
+          [
+            'Liquidity / surrender schedule',
+            'Long-term contract with a surrender period; limited free withdrawals often allowed each year',
+            'Surrender period tied to the guarantee term; limited free withdrawals often allowed',
+            'CDs may charge early-withdrawal penalties; brokerage investments are generally more liquid',
+          ],
+          [
+            'Income options',
+            'Optional lifetime income riders or annuitization',
+            'Annuitization or income riders on some contracts',
+            'CDs pay interest only; market investments require a withdrawal strategy',
+          ],
+          [
+            'Tax treatment',
+            'Tax-deferred growth',
+            'Tax-deferred growth',
+            'CD interest generally taxable each year; taxable brokerage accounts may owe tax on gains and dividends',
+          ],
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Key Trade-Offs and Questions to Review Before Choosing a Contract',
+      },
+      {
+        type: 'paragraph',
+        text: 'An FIA can be a useful tool, but it is not the right fit for every household or every dollar. Before choosing a contract, common review points include:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Surrender period:** FIAs are long-term contracts. Withdrawing more than the free-withdrawal amount during the surrender period can trigger surrender charges. Households should consider whether the money might be needed for emergencies, home repairs, or healthcare.',
+          '**Caps, participation rates, and spreads:** These limits determine how much of an index gain is credited, and some can change over time. Comparing them across carriers, and understanding which are guaranteed, matters more than any single headline number.',
+          '**Carrier financial strength:** Because guarantees depend on the issuing insurer, reviewing the carrier\'s financial strength ratings from independent rating agencies is a sensible step.',
+          '**Rider fees:** Income or other optional riders can add annual costs. It helps to confirm what the rider pays, when it can be turned on, and how the fee is calculated.',
+          '**Liquidity needs:** Keeping an emergency reserve outside the annuity helps avoid unplanned withdrawals.',
+          '**Not a promise of market returns:** An FIA does not capture the full return of the index, and it does not pay dividends. It is designed to trade some upside potential for protection from index losses.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Local Context for Palm Beach County and Florida Retirees',
+      },
+      {
+        type: 'paragraph',
+        text: 'Palm Beach County is home to many retirees and seasonal residents who split the year between Florida and another state. Florida has no state personal income tax, which is one reason many retirees choose to make it home, though federal taxes on annuity withdrawals still apply.',
+      },
+      {
+        type: 'paragraph',
+        text: 'For households that spend part of the year elsewhere, it is worth confirming that the contract is approved in the state where it is purchased, since annuity products and features can vary by state. Extended family members living in other states may also have questions, and licensed guidance depends on where the contract owner lives.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Based in the West Palm Beach area, Jason York with Insurance Made Simple is licensed in 21 states: Florida, Alabama, Georgia, South Carolina, North Carolina, Tennessee, Kentucky, Virginia, Maryland, New York, Ohio, Mississippi, Pennsylvania, Michigan, Arizona, Indiana, Missouri, Texas, Arkansas, Kansas, and Utah.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Frequently Asked Questions',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Is a Fixed Indexed Annuity the same as investing in the stock market?** No. An FIA is an insurance contract. The index is used only as a reference to calculate interest credits, subject to limits such as caps, participation rates, or spreads. The owner does not own shares or receive index dividends.',
+          '**Can a Fixed Indexed Annuity lose money?** Index declines generally do not reduce the protected value of an FIA, because credited interest is typically floored, often at zero. However, surrender charges on withdrawals above the free-withdrawal amount, rider fees, and taxes can reduce what is received. All guarantees are backed by the claims-paying ability of the issuing insurer.',
+          '**What is the difference between a Fixed Indexed Annuity and a fixed annuity (MYGA)?** A fixed annuity or multi-year guaranteed annuity (MYGA) credits a declared interest rate that is guaranteed for a set period. An FIA credits interest based on index performance, which can be higher or lower than a fixed rate depending on the index and the contract limits, including zero in a down period.',
+          '**How can money be accessed from an FIA?** Many contracts allow a limited free withdrawal each year, often after the first contract year, though amounts and rules vary. Withdrawals above that amount during the surrender period may incur surrender charges, and taxable amounts withdrawn before age 59½ may face an additional IRS tax.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Independent Guidance Across Palm Beach County and 21 States',
+      },
+      {
+        type: 'paragraph',
+        text: 'Every insurance company designs its annuities differently. Caps, participation rates, surrender periods, free-withdrawal rules, and rider costs can vary widely from one carrier to the next. An independent broker can compare options from multiple carriers side by side, explain the trade-offs in plain English, and help retirees and families decide whether an FIA, a fixed annuity, or another approach fits their goals.',
+      },
+      {
+        type: 'paragraph',
+        text: 'To review Fixed Indexed Annuity options with zero pressure, visit www.insurancesimplified.info, book a time at https://scheduler.zoom.us/medicare-professor, or call (561) 770-7957 to schedule a free review.',
+      },
+      {
+        type: 'cta',
+        heading: 'Ready to see how Fixed Indexed Annuity options compare for 2027?',
+        text: 'To review Fixed Indexed Annuity options with zero pressure, visit www.insurancesimplified.info, book a time at https://scheduler.zoom.us/medicare-professor, or call (561) 770-7957 to schedule a free review.',
+      },
+      {
+        type: 'paragraph',
+        text: '**Educational disclaimer:** This article is for general educational purposes only and is not tax, legal, or financial advice. Annuity guarantees are backed solely by the claims-paying ability of the issuing insurance company. Features, rates, riders, and availability vary by contract, carrier, and state.',
+      },
+    ],
+  },
+  {
     slug: 'employer-group-life-vs-personal-term-life-palm-beach-county',
     title:
       'Employer Group Life Insurance vs. Personal Term Life: Why Palm Beach County Families Review Coverage Before 2027',
