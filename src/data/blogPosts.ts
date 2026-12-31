@@ -29,6 +29,180 @@ export const BLOG_INDEX_SEO = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'life-insurance-beneficiary-review-palm-beach-county',
+    title:
+      'New Year Life Insurance Beneficiary Review: A Simple Check for Palm Beach County and Multi-State Families',
+    seoTitle: 'Life Insurance Beneficiary Review | Palm Beach County',
+    description:
+      'Outdated beneficiary forms can delay life insurance payouts. A simple New Year checklist for Palm Beach County and multi-state families to stay on track.',
+    excerpt:
+      'A life insurance policy can be well chosen and fully paid, yet still fail to reach the right people if the beneficiary form is out of date, so a quick New Year review is one of the easiest ways for Palm Beach County and multi-state families to protect their plans.',
+    category: 'Life & Annuities',
+    publishedAt: '2026-12-31',
+    readTime: '4 min read',
+    keywords: [
+      'life insurance beneficiary review',
+      'contingent beneficiary',
+      'per stirpes vs per capita',
+      'life insurance probate',
+      'life insurance West Palm Beach',
+      'life insurance Boynton Beach',
+      'life insurance Palm Beach County',
+      'independent life insurance broker Florida',
+    ],
+    content: [
+      {
+        type: 'paragraph',
+        text: 'January is a natural time to get organized. Tax documents, budgets, and resolutions get attention, but one of the most important pieces of paperwork often goes untouched for years: the **beneficiary designation** on a life insurance policy.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A policy can be well chosen and fully paid, yet still fail to reach the right people if the beneficiary form is out of date. For families in West Palm Beach, Boynton Beach, and across Palm Beach County, plus those with loved ones in other states, a quick beneficiary review is one of the easiest ways to protect a family\'s plans.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Why the Beneficiary Form Matters So Much',
+      },
+      {
+        type: 'paragraph',
+        text: 'Life insurance proceeds are paid according to the beneficiary designation on file with the insurance company. In most cases, that designation controls the payout, even if a will says something different. When a living beneficiary is named, proceeds generally pass directly to that person and do not go through probate. That typically means faster access to funds when a family needs them most.',
+      },
+      {
+        type: 'paragraph',
+        text: 'When the form is blank, outdated, or names someone who has passed away, the proceeds may be paid to the policy owner\'s estate instead. That can mean court involvement, delays, and money going somewhere other than intended.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Primary vs. Contingent Beneficiaries',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Primary beneficiary:** The first person or people in line to receive the death benefit.',
+          '**Contingent beneficiary:** The backup, who receives the benefit if no primary beneficiary is living when the claim is paid.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Many forms list only a primary beneficiary. Adding a contingent beneficiary is a simple step that helps keep proceeds out of the estate if the unexpected happens.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Common Beneficiary Mistakes We See',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Naming an ex-spouse by accident',
+      },
+      {
+        type: 'paragraph',
+        text: 'After a divorce, an old designation can remain on file for years. State laws and plan rules on automatic changes vary, so the safest path is to update the form directly with the carrier.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Naming minor children directly',
+      },
+      {
+        type: 'paragraph',
+        text: 'Insurance companies generally cannot pay a large death benefit directly to a minor. A court may need to appoint someone to manage the money. Many families instead name a trust or use a custodial arrangement, often with guidance from an estate planning attorney.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Forgetting about new family members',
+      },
+      {
+        type: 'paragraph',
+        text: 'Marriages, births, grandchildren, and blended families all change the picture. A policy bought ten years ago may not reflect today\'s family.',
+      },
+      {
+        type: 'heading',
+        level: 3,
+        text: 'Unclear percentages or names',
+      },
+      {
+        type: 'paragraph',
+        text: 'Listing "my children" without names, or percentages that do not add up to 100%, can create confusion at claim time. Full legal names and clear percentages help a claim move smoothly.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Per Stirpes vs. Per Capita, in Plain English',
+      },
+      {
+        type: 'paragraph',
+        text: 'If a beneficiary passes away before the insured, what happens to that person\'s share?',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Per stirpes** generally passes the share down to that beneficiary\'s children.',
+          '**Per capita** generally divides the share among the remaining named beneficiaries.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Carriers word these options differently, so it is worth confirming how a specific policy handles them.',
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Extra Considerations for Multi-State Families',
+      },
+      {
+        type: 'paragraph',
+        text: 'Many Palm Beach County households moved here from another state, have children living elsewhere, or split time between two homes. A few points to keep in mind:',
+      },
+      {
+        type: 'list',
+        items: [
+          '**Policies bought in another state** usually remain in force after a move to Florida, but the address and contact details on file should be updated.',
+          '**Beneficiaries living in other states** should have current contact information listed so the carrier can reach them.',
+          '**Estate documents prepared in another state** may be worth reviewing with a Florida estate attorney to make sure everything works together.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'A Five-Minute Beneficiary Checklist',
+      },
+      {
+        type: 'list',
+        ordered: true,
+        items: [
+          'Locate every policy, including older individual and permanent policies.',
+          'Request a current beneficiary confirmation from each carrier.',
+          'Confirm full legal names, relationships, and percentages.',
+          'Add or update contingent beneficiaries.',
+          'Coordinate any trust or estate plan with an attorney.',
+        ],
+      },
+      {
+        type: 'heading',
+        level: 2,
+        text: 'Independent Guidance Across Palm Beach County and 21 States',
+      },
+      {
+        type: 'paragraph',
+        text: 'Insurance Made Simple is an independent agency licensed in 21 states. We help families in West Palm Beach, Boynton Beach, Delray Beach, Palm Beach Gardens, and beyond review existing life insurance, update beneficiary designations with the carrier, and compare new coverage options from top-rated companies when a family\'s needs have changed.',
+      },
+      {
+        type: 'cta',
+        heading: 'Start the new year organized.',
+        text: 'Visit www.insurancesimplified.info or call (561) 770-7957 for a free, no-obligation policy and beneficiary review.',
+      },
+      {
+        type: 'paragraph',
+        text: 'This article is general educational information, not legal or tax advice. For estate planning questions, consult a licensed attorney.',
+      },
+    ],
+  },
+  {
     slug: 'fixed-indexed-annuities-record-q3-2026-annuity-sales-palm-beach-county',
     title:
       'Fixed Indexed Annuities After Record Q3 2026 Annuity Sales: Principal Protection and Predictable Retirement Income for Palm Beach County Retirees',
